@@ -34,8 +34,8 @@ KernelScope takes simple input files (CSV/JSON), runs **every algorithm** on the
 | **Priyanshu Kumar Singh** | 2401010174 |
 | **Pooja** | 2401010136 |
 
-🏫 **Programme:** B.Tech Computer Science and Engineering (Core A)
-📚 **Section:** C
+🏫 **Programme:** B.Tech Computer Science and Engineering
+📚 **B.tech CSE Core : ** Section C
 📝 **Project:** Operating Systems course project
 
 ---
