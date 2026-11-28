@@ -1,0 +1,8 @@
+{
+  "_comment": "Nobody can finish with nothing available: unsafe state",
+  "processes": ["P0", "P1", "P2"],
+  "resources": ["R1", "R2"],
+  "available": [0, 0],
+  "allocation": [[1,0],[0,1],[1,1]],
+  "max": [[2,1],[1,2],[2,3]]
+}

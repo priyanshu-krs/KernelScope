@@ -1,0 +1,7 @@
+{
+  "_comment": "Boundary case: head on cylinder 0, requests on both disk edges",
+  "head": 0,
+  "cylinders": 200,
+  "direction": "up",
+  "requests": [0, 199, 100]
+}

@@ -1,0 +1,5 @@
+{
+  "_comment": "Classic fit comparison: first-fit fails on 426, best-fit places all four",
+  "blocks": [100, 500, 200, 300, 600],
+  "requests": [212, 417, 112, 426]
+}

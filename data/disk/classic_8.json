@@ -1,0 +1,7 @@
+{
+  "_comment": "Classic: FCFS=640, SSTF=236, SCAN(up)=331, LOOK=299",
+  "head": 53,
+  "cylinders": 200,
+  "direction": "up",
+  "requests": [98, 183, 37, 122, 14, 124, 65, 67]
+}
