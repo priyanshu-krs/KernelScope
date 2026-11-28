@@ -19,3 +19,4 @@ OS concepts simulator: CPU scheduling, page replacement, memory allocation, dead
 - outputs/: charts, tables, screenshots, traces
 - tests/: python -m unittest discover tests
 # KernelScope
+# KernelScope
