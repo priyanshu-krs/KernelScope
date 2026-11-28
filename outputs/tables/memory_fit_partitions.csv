@@ -1,0 +1,4 @@
+Strategy,Placed,Failed,Remaining holes,Ext. frag %
+First-fit,3,[426],"[100, 176, 200, 300, 183]",68.7
+Best-fit,4,-,"[100, 83, 88, 88, 174]",67.4
+Worst-fit,3,[426],"[100, 83, 200, 300, 276]",68.7

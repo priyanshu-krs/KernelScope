@@ -1,0 +1,4 @@
+Dataset,Check,Verdict,Detail
+banker_safe,Banker's safety,SAFE,P1 -> P3 -> P4 -> P0 -> P2
+banker_unsafe,Banker's safety,UNSAFE,no safe sequence
+detect_deadlocked,Detection,DEADLOCK,"P1, P2, P3, P4"
