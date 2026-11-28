@@ -1,111 +1,247 @@
-# 🚚 Delivery Route Optimization — ADA Capstone Project
+<div align="center">
 
-A mini-project implementing multiple algorithmic paradigms to solve a real-world e-commerce delivery routing problem, inspired by platforms like Amazon and Flipkart.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=180&section=header&text=KernelScope&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=An%20Operating%20Systems%20Simulator&descAlignY=72" alt="KernelScope banner" />
 
----
+### 🧠 Run it. Compare it. See it.
 
-## 📁 Project Structure
+A command-line OS simulator that **runs, compares and visualises** the classic algorithms:
+⚙️ CPU Scheduling · 🧩 Page Replacement · 💾 Memory Allocation · 🔒 Deadlock Handling · 💿 Disk Scheduling
 
-```
-delivery-route-mini-project/
-├── notebooks/
-│   └── delivery_route_optimization.ipynb   # Main notebook with all code & analysis
-├── images/                                 # Output plots (route maps, performance graphs)
-├── requirements.txt                        # Python dependencies
-└── README.md                               # This file
-```
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Charts-11557c?logo=plotly&logoColor=white)
+![Tests](https://img.shields.io/badge/Tests-85%20passing-brightgreen?logo=checkmarx&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20WSL%20%7C%20Windows-lightgrey?logo=linux&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Complete-success)
 
----
+<br>
 
-## 🧠 Algorithm Strategies
+<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode" alt="tech stack" />
 
-### 1. Recurrence-Based Route Cost Function
-A recursive function that computes the minimum travel cost across all delivery routes. The base case returns to the warehouse once all nodes are visited; the recursive case selects the next unvisited node minimizing cumulative cost.
-
-**Output:** Minimum route cost via brute-force recursive traversal.
-
-### 2. Greedy Parcel Selection
-Uses a **value-to-weight ratio** greedy strategy (fractional knapsack style) to select the most profitable parcels within the vehicle's weight capacity.
-
-**Output:** Selected parcel list, total value loaded, total weight used.
-
-### 3. Dynamic Programming — Time Window Scheduling
-A DP table checks whether parcels can be delivered within their time windows. Each parcel has an `[earliest, latest]` delivery window. DP validates feasible scheduling order.
-
-**Output:** Feasible delivery schedule respecting time windows.
-
-### 4. Dijkstra's Shortest Path
-Runs Dijkstra's algorithm from the warehouse (node 0) to each customer location using a weighted graph.
-
-**Output:** Shortest path distances and routes to all delivery locations.
-
-### 5. Minimum Spanning Tree (Prim's Algorithm)
-Builds an MST of the delivery graph when return-to-base is not required. Useful for estimating lower-bound route cost.
-
-**Output:** MST edges and total MST weight.
-
-### 6. TSP — Held-Karp Dynamic Programming
-Solves the Traveling Salesman Problem optimally for small inputs (n ≤ 10) using bitmask DP. Returns the optimal delivery sequence and total distance.
-
-**Output:** Optimal TSP route and minimum total distance.
-
-### 7. Profiling & Visualization
-- `time` module: Measures execution time for each algorithm
-- `memory_profiler`: Tracks memory usage
-- `networkx` + `matplotlib`: Plots route graphs
-- Profit vs Weight and Time vs Location Count charts
+</div>
 
 ---
 
-## 📊 Summary Table
+## 📖 About
 
-| Algorithm | Time Complexity | Space Complexity | Use Case |
-|---|---|---|---|
-| Recursive Route Cost | O(n!) | O(n) | Exact cost, small n |
-| Greedy Knapsack | O(n log n) | O(n) | Parcel selection |
-| DP Time Window | O(n²) | O(n²) | Schedule validation |
-| Dijkstra | O((V+E) log V) | O(V) | Shortest path |
-| Prim's MST | O(E log V) | O(V) | Network planning |
-| TSP Held-Karp | O(n² · 2ⁿ) | O(n · 2ⁿ) | Optimal routing |
+KernelScope takes simple input files (CSV/JSON), runs **every algorithm** on them, and produces comparison tables, charts and a written analysis, so you can see *why* one algorithm beats another instead of only reading about it. 🚀
 
 ---
 
-## 🔍 Reflection
+## 👥 Team
 
-- **Optimization vs Realism:** The TSP optimal route doesn't always align with time windows. A combined approach is needed for real deployments.
-- **Algorithm Trade-offs:** Greedy is fastest (O(n log n)) but suboptimal. DP gives exact results at higher cost. TSP becomes infeasible beyond n=15.
-- **NP-hard Challenge:** TSP brute-force fails around n=12–13; Held-Karp extends feasibility to ~n=20.
-- **Visualization:** Route graphs clearly show clustering opportunities; profit/weight plots reveal high-ROI parcel patterns.
-- **Feature Suggestion:** Adding fuel cost as an edge weight function and multi-vehicle dispatch would significantly improve realism.
+| 👤 Name | 🎓 Roll Number |
+|---|---|
+| **Priyanshu Kumar Singh** | 2401010174 |
+| **Pooja** | 2401010136 |
+
+🏫 **Programme:** B.Tech Computer Science and Engineering (Core A)
+📚 **Section:** C
+📝 **Project:** Operating Systems course project
 
 ---
 
-## ▶️ How to Run
+## ✨ Features
+
+| | Module | Algorithms / checks |
+|---|---|---|
+| ⚙️ | **CPU scheduling** | FCFS, SJF, SRTF, Priority (non-preemptive), Priority (preemptive), Round Robin (configurable quantum) |
+| 🧩 | **Page replacement** | FIFO, LRU, OPT, CLOCK, with a fault curve over 1 to N frames and a Belady's anomaly demo |
+| 💾 | **Memory allocation** | First-fit, Best-fit, Worst-fit, with external fragmentation reporting |
+| 🔒 | **Deadlock handling** | Banker's safety check, Banker's resource-request check, deadlock detection |
+| 💿 | **Disk scheduling** | FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK |
+| 📊 | **Analysis engine** | Runs everything on every dataset and writes tables, charts and a Markdown summary |
+| 🛠️ | **Tooling** | Interactive menu, input validation with clean error messages, activity log, terminal-style PNG screenshots |
+
+📏 **Scheduling metrics:** average waiting time, turnaround time, response time, CPU utilisation, throughput, context switches.
+📏 **Disk metrics:** total head movement, average seek, service order.
+
+---
+
+## 📸 Sample output
+
+### ⚙️ CPU scheduling (textbook 4-process example)
+
+| Algorithm | Avg wait | Avg TAT | Avg resp | Ctx switches |
+|---|---|---|---|---|
+| FCFS | 8.75 | 15.25 | 8.75 | 3 |
+| SJF | 7.75 | 14.25 | 7.75 | 3 |
+| SRTF 🏆 | **6.50** | 13.00 | 4.25 | 4 |
+| Priority | 7.75 | 14.25 | 7.75 | 3 |
+| Priority-P 🏆 | **6.50** | 13.00 | 4.25 | 4 |
+| RR (q=4) | 11.75 | 18.25 | 4.50 | 7 |
+
+<p align="center">
+  <img src="outputs/charts/sched_textbook_4proc_gantt.png" width="48%" alt="Gantt chart" />
+  <img src="outputs/charts/sched_textbook_4proc_comparison.png" width="48%" alt="Scheduling comparison" />
+</p>
+
+### 💿 Disk scheduling (classic 8-request example, head at 53)
+
+<p align="center">
+  <img src="outputs/charts/disk_classic_8_movement.png" width="48%" alt="Disk head movement" />
+  <img src="outputs/charts/disk_classic_8_paths.png" width="48%" alt="Disk head paths" />
+</p>
+
+### 🧩 Page faults vs. number of frames
+
+<p align="center">
+  <img src="outputs/charts/memory_locality_200_generated_faults.png" width="60%" alt="Page fault curve" />
+</p>
+
+### 💾 Memory fit comparison
+
+<p align="center">
+  <img src="outputs/charts/memory_fit_comparison.png" width="60%" alt="Memory fit comparison" />
+</p>
+
+### 🖥️ Terminal screenshots
+
+<p align="center">
+  <img src="outputs/screenshots/02_schedule.png" width="48%" alt="Schedule output" />
+  <img src="outputs/screenshots/07_banker_safety.png" width="48%" alt="Banker's safety check" />
+</p>
+<p align="center">
+  <img src="outputs/screenshots/10_disk.png" width="48%" alt="Disk scheduling output" />
+  <img src="outputs/screenshots/12_analysis.png" width="48%" alt="Analysis output" />
+</p>
+
+📂 More screenshots are in [`outputs/screenshots/`](outputs/screenshots) and the full written analysis is in [`outputs/analysis_summary.md`](outputs/analysis_summary.md).
+
+---
+
+## 🚀 Getting started
+
+### 📋 Requirements
+
+- 🐍 Python 3.10 or newer
+- 📈 `matplotlib` (for charts)
+
+### 🔧 Installation
 
 ```bash
-# 1. Clone repo and navigate
-git clone <repo-url>
-cd delivery-route-mini-project
+git clone https://github.com/priyanshu-krs/KernelScope.git
+cd KernelScope
 
-# 2. Create virtual environment
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+python3 -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+pip install matplotlib
+```
 
-# 3. Install dependencies
-pip install -r requirements.txt
+### ▶️ Run
 
-# 4. Launch JupyterLab
-jupyter lab notebooks/delivery_route_optimization.ipynb
+```bash
+python main.py                  # interactive menu
+python main.py -h               # list all commands
+```
+
+Common commands:
+
+```bash
+# Compare all scheduling algorithms on a dataset, with per-algorithm detail
+python main.py schedule --file data/scheduling/textbook_4proc.csv --detail
+
+# Run every module on every dataset: tables + charts + summary report
+python main.py analyze
+
+# Turn saved terminal traces into PNG screenshots
+python main.py screenshots
+
+# View the activity log
+python main.py log
+```
+
+💡 Use `python main.py <command> -h` for the options of any command.
+
+🎬 To record a full demo (traces and screenshots):
+
+```bash
+bash scripts/demo.sh
 ```
 
 ---
 
-## 📚 References
-- Cormen, Leiserson, Rivest, Stein — *Introduction to Algorithms* (CLRS)
-- MIT OCW: TSP and NP-hard problems
-- GeeksforGeeks: Held-Karp, Dijkstra, Prim implementations
-- NetworkX Documentation: https://networkx.org/
+## 🗂️ Input formats
+
+**⚙️ Scheduling** (`data/scheduling/*.csv`): header must contain `pid,arrival,burst`, with an optional `priority` column (lower number = higher priority).
+
+```csv
+pid,arrival,burst,priority
+P1,0,8,3
+P2,1,4,1
+P3,2,9,4
+P4,3,5,2
+```
+
+**💿 Disk, 💾 memory and 🔒 deadlock** (`data/disk`, `data/memory`, `data/deadlock`): JSON files. See the bundled examples such as `data/disk/classic_8.json` and `data/deadlock/banker_safe.json` for the exact structure.
+
+⚠️ Invalid input (missing columns, duplicate PIDs, negative values, missing files) produces a clear `[ERROR]` message instead of a stack trace.
 
 ---
 
-*Submitted for ADA Capstone Assignment — v1.0-submission*
+## 📦 Output
+
+Running `python main.py analyze` generates:
+
+```
+outputs/
+├── analysis_summary.md   # written observations per module
+├── tables/               # CSV results for every dataset
+├── charts/               # PNG charts (Gantt, comparisons, fault curves, disk paths)
+├── traces/               # captured terminal sessions
+└── screenshots/          # terminal-style PNGs of the traces
+```
+
+---
+
+## 🏗️ Project structure
+
+```
+KernelScope/
+├── main.py               # entry point (forwards to kscope.main)
+├── kscope/
+│   ├── main.py           # CLI and interactive menu
+│   ├── scheduler.py      # CPU scheduling algorithms
+│   ├── memory.py         # page replacement and contiguous allocation
+│   ├── deadlock.py       # Banker's algorithm and deadlock detection
+│   ├── disk.py           # disk scheduling algorithms
+│   ├── analysis.py       # batch analysis engine and report builder
+│   ├── charts.py         # matplotlib charts and screenshot renderer
+│   └── utils.py          # validation, file loading, CSV/table helpers
+├── data/                 # sample input datasets
+├── scripts/              # demo.sh, sysinfo.sh, capture_workload.sh
+├── tests/                # unit and CLI tests
+└── outputs/              # generated results
+```
+
+---
+
+## 🧪 Testing
+
+```bash
+python -m unittest discover tests
+```
+
+✅ The suite covers all five modules plus input validation and CLI behaviour (85 tests).
+
+---
+
+## 📝 Design notes
+
+- 🔁 **C-SCAN / C-LOOK totals** depend on whether the return jump across the disk is counted as head movement. This is controlled by the `count_return` option.
+- 💿 **SCAN vs. LOOK:** SCAN travels to the disk edge before reversing, LOOK reverses at the last request, so LOOK is never worse.
+- 🔮 **OPT** page replacement looks at future references, so it is the theoretical lower bound and not implementable in a real OS.
+- ⏱️ **SRTF** minimises average waiting time at the cost of extra context switches and possible starvation of long jobs.
+
+---
+
+<div align="center">
+
+### 🙌 Thanks for checking out KernelScope!
+
+Made with ❤️ by **Priyanshu Kumar Singh** and **Pooja**
+
+⭐ Star this repo if you found it useful!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" />
+
+</div>
