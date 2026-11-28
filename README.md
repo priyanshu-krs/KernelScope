@@ -18,3 +18,4 @@ OS concepts simulator: CPU scheduling, page replacement, memory allocation, dead
 - data/: input datasets
 - outputs/: charts, tables, screenshots, traces
 - tests/: python -m unittest discover tests
+# KernelScope
